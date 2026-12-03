@@ -1,0 +1,9 @@
+<h1> Smart Village </h1>
+{%load static %}
+<img src="{% static 'images/log.png' %}"/>
+<p> Welcome to smart village </p>
+{% for obj in data %}
+<p> Name: {{obj.name | upper}} </p>
+<p> Number: {{obj.number}} </p>
+<p> Phno: {{obj.phno | default:'Not available'}}</p>
+{% endfor %}
