@@ -1,14 +1,12 @@
 from django.shortcuts import render
-from django.http import HttpResponse
+
 
 # Create your views here.
-def home(request):
-    details=data={'data': [
-        {'name' : 'Anu',
-        'number':1,
-        'phno' :1234},
-        {'name' : 'Amy',
-        'number':2
-        }
-    ]}
-    return render(request,'index.html',details)
+def login_view(request):
+    return render(request, 'login.html')
+
+def register_view(request):
+    return render(request, 'register.html')
+
+def forgot_password_view(request):
+    return render(request, 'forgot_password.html')
