@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Village</title>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Smart Village</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#contact">Contact</a>
+            <a href="{% url 'login' %}">Login</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <section>
+
+        <h1>Welcome to Smart Village</h1>
+
+        <h3>
+            An Integrated E-Governance and Community Service Portal
+        </h3>
+
+        <p>
+            Smart Village is a digital platform designed to bring
+            essential village services together in one place.
+            Citizens can access government services, submit complaints,
+            book doctor appointments and connect with local service workers.
+        </p>
+
+        <a href="{% url 'login' %}">Get Started</a>
+
+    </section>
+
+    <hr>
+
+    <section id="about">
+
+        <h2>About Smart Village</h2>
+
+        <p>
+            Smart Village aims to make village administration and
+            community services easier, faster and more transparent.
+            It provides a common platform for citizens, Panchayat
+            officials, healthcare staff and local service workers.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <section id="services">
+
+        <h2>Our Services</h2>
+
+        <p>Explore the services available through our portal.</p>
+
+        <div>
+
+            <h3>Certificate Services</h3>
+            <p>
+                Apply for certificates and track application status.
+            </p>
+
+            <h3>Complaint Management</h3>
+            <p>
+                Submit complaints about local issues and track their status.
+            </p>
+
+            <h3>Healthcare Services</h3>
+            <p>
+                View healthcare information and book doctor appointments.
+            </p>
+
+            <h3>Medical Records</h3>
+            <p>
+                Access your medical visit records through the portal.
+            </p>
+
+            <h3>Local Service Workers</h3>
+            <p>
+                Find local workers and request their services.
+            </p>
+
+            <h3>Public Information</h3>
+            <p>
+                View Panchayat notices, schemes, events and job vacancies.
+            </p>
+
+            <h3>Feedback and Ratings</h3>
+            <p>
+                Share feedback and ratings about completed worker services.
+            </p>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <section id="announcements">
+
+        <h2>Latest Announcements</h2>
+
+        <ul>
+            <li>Water Supply Maintenance Notice</li>
+            <li>Upcoming Medical Camp</li>
+            <li>Vaccination Programme Announcement</li>
+        </ul>
+
+        <p>
+            <a href="{% url 'view_publicinfo' %}">
+                View All Announcements
+            </a>
+        </p>
+
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p><strong>Panchayat:</strong> North Paravur Panchayat</p>
+
+        <p><strong>Address:</strong> North Paravur, Ernakulam, Kerala</p>
+
+        <p><strong>Phone:</strong> 0484-0000000</p>
+
+        <p><strong>Email:</strong> panchayat@gmail.com</p>
+
+    </section>
+
+    <hr>
+
+    <footer>
+
+        <p>
+            Smart Village – An Integrated E-Governance and
+            Community Service Portal
+        </p>
+
+        <p>© 2026 Smart Village. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

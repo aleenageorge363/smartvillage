@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Healthcare Programmes</title>
+</head>
+<body>
+
+    <h1>Manage Healthcare Programmes and Events</h1>
+
+    <a href="{% url 'hospital_dashboard' %}">Back to Dashboard</a>
+
+    <hr>
+
+    <a href="{% url 'add_events' %}">Add New Programme / Event</a>
+
+    <br><br>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <th>Sl. No.</th>
+            <th>Programme / Event Title</th>
+            <th>Category</th>
+            <th>Programme Date</th>
+            <th>Time</th>
+            <th>Location</th>
+            <th>Document</th>
+            <th>Actions</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Polio Vaccination Programme</td>
+            <td>Vaccination</td>
+            <td>15-12-2026</td>
+            <td>09:00 AM</td>
+            <td>Healthcare Centre</td>
+            <td><a href="#">View Document</a></td>
+            <td>
+                <a href="{% url 'add_events' %}">Edit</a>
+                |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Free Medical Camp</td>
+            <td>Medical Camp</td>
+            <td>18-12-2026</td>
+            <td>10:00 AM</td>
+            <td>Panchayat Hall</td>
+            <td>Not Uploaded</td>
+            <td>
+                <a href="{% url 'add_events' %}">Edit</a>
+                |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Health Awareness Programme</td>
+            <td>Health Awareness</td>
+            <td>20-12-2026</td>
+            <td>11:00 AM</td>
+            <td>Healthcare Centre</td>
+            <td><a href="#">View Document</a></td>
+            <td>
+                <a href="{% url 'add_events' %}?id=3">Edit</a>
+                |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

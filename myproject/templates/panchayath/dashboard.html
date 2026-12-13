@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Village - Panchayat Dashboard</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>SMART VILLAGE</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="/logout/">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <aside>
+            <h2>Panchayat</h2>
+
+            <nav>
+                <a href="/panchayat/dashboard/">Dashboard</a>
+                <a href="{% url 'view_certificate' %}">Certificates</a>
+                <a href="{% url 'view_complaint' %}">Complaints</a>
+                <a href="{% url 'add_publicinfo' %}">Public Information</a>
+            </nav>
+        </aside>
+
+
+        <section>
+
+            <h2>Dashboard Overview</h2>
+            <p>Welcome to Panchayat Administration</p>
+
+            <div>
+                <h3>Certificates</h3>
+
+                <p>Total Requests: 120</p>
+                <p>Completed: 85</p>
+                <p>Pending: 35</p>
+            </div>
+
+
+            <div>
+                <h3>Complaints</h3>
+
+                <p>Total Complaints: 45</p>
+                <p>Completed: 30</p>
+                <p>Pending: 15</p>
+            </div>
+
+
+            <div>
+                <h3>Service Progress</h3>
+
+                <p>Certificate Completion: 71%</p>
+                <p>Complaint Resolution: 67%</p>
+            </div>
+
+        </section>
+
+        <aside>
+            <h2>Latest Public Information</h2>
+
+            <div>
+                <h3>Village Meeting</h3>
+                <p>Upcoming Panchayat meeting details.</p>
+            </div>
+
+            <div>
+                <h3>Water Supply Update</h3>
+                <p>Latest water supply information.</p>
+            </div>
+
+            <div>
+                <h3>Government Scheme</h3>
+                <p>New government scheme information.</p>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <a href="{% url 'view_certificate' %}"></a>
+
+</body>
+</html>

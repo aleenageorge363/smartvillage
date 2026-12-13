@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Public Information</title>
+</head>
+
+<body>
+
+    <h1>Manage Public Information</h1>
+
+    <hr>
+
+    <h2>Published Information</h2>
+
+    <br><br>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <th>Sl. No.</th>
+            <th>Information Title</th>
+            <th>Category</th>
+            <th>Published Date</th>
+            <th>Document</th>
+            <th>Actions</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Water Supply Notice</td>
+            <td>Notice</td>
+            <td>08-12-2026</td>
+            <td><a href="#">View Document</a></td>
+            <td>
+                <a href="{% url 'add_publicinfo' %}">Edit</a>
+                |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Hiring Teachers</td>
+            <td>Job Vacancy</td>
+            <td>07-12-2026</td>
+            <td><a href="#">View Document</a></td>
+            <td>
+                <a href="{% url 'add_publicinfo' %}">Edit</a>
+                |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Agriculture Development Scheme</td>
+            <td>Scheme</td>
+            <td>05-12-2026</td>
+            <td>Not Uploaded</td>
+            <td>
+                <a href="{% url 'add_publicinfo' %}">Edit</a>
+                |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+    </table><br>
+
+    <a href="{% url 'panchayath_dashboard' %}">Back to Dashboard</a>
+
+</body>
+</html>

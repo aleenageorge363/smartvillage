@@ -1,0 +1,51 @@
+<h2>Edit Profile</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <h3>Personal Details</h3>
+
+        <label>Full Name:</label>
+        <input type="text" name="name" value="Rahul Kumar">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="text" name="phone" value="9876543210">
+        <br><br>
+
+        <label>Email Address:</label>
+        <input type="email" name="email" value="rahul@gmail.com">
+        <br><br>
+
+        <label>Place:</label>
+        <input type="text" name="place" value="North Paravur">
+        <br><br>
+
+        <h3>Service Details</h3>
+
+        <label>Service Type:</label>
+        <select name="service">
+            <option value="Plumber" selected>Plumber</option>
+            <option value="Electrician">Electrician</option>
+            <option value="Carpenter">Carpenter</option>
+            <option value="Painter">Painter</option>
+            <option value="House Cleaning">House Cleaning</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+
+        <label>Additional Services:</label>
+        <input type="text" name="additional_services"
+               value="Pipe Repair, Tap Repair">
+        <br><br>
+
+        <label>Experience:</label>
+        <input type="text" name="experience" value="3 Years">
+        <br><br>
+
+        <button type="submit">Save Changes</button>
+
+    </form>
+
+</body>
+</html>

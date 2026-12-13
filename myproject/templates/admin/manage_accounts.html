@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage User Accounts</title>
+</head>
+<body>
+
+    <h1>Manage User Accounts</h1>
+
+    <a href="{% url 'admin_dashboard' %}">Back to Dashboard</a>
+
+    <hr>
+
+    <h2>Registered Users</h2>
+
+    <form method="GET">
+        <input type="text" name="search" placeholder="Search by name or ID">
+
+        <select name="role">
+            <option value="">All Users</option>
+            <option value="Citizen">Citizen</option>
+            <option value="Worker">Worker</option>
+        </select>
+
+        <button type="submit">Search</button>
+    </form>
+
+    <br>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Sl. No.</th>
+            <th>User ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Account Type</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>CIT001</td>
+            <td>Rahul Kumar</td>
+            <td>rahul@gmail.com</td>
+            <td>Citizen</td>
+            <td>
+                <a href="{% url 'view_user' %}">View Details</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>WRK001</td>
+            <td>Arun Kumar</td>
+            <td>arun@gmail.com</td>
+            <td>Worker</td>
+            <td>
+                <a href="{% url 'view_user' %}">View Details</a>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

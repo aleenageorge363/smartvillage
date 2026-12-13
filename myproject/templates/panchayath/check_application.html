@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Details</title>
+</head>
+
+<body>
+
+    <h1>Certificate Application Details</h1>
+
+    <a href="{% url 'view_certificate' %}">Back to Applications</a>
+
+    <hr>
+
+    <h2>Applicant Information</h2>
+
+    <p>Applicant Name: Rahul Kumar</p>
+    <p>Applicant ID: CIT-001</p>
+    <p>Phone Number: 9876543210</p>
+    <p>Address: North Paravur, Ernakulam</p>
+
+    <hr>
+
+    <h2>Certificate Information</h2>
+
+    <p>Application Number: CERT-2026-001</p>
+    <p>Certificate Type: Income Certificate</p>
+    <p>Application Date: 08-12-2026</p>
+    <p>Status: Pending</p>
+
+    <hr>
+
+    <h2>Uploaded Supporting Document</h2>
+
+    <p>income_proof.pdf</p>
+
+    <a href="#">View Document</a>
+
+    <hr>
+
+    <h2>Application Decision</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <button type="submit" name="action" value="approve">
+            Approve
+        </button>
+
+        <button type="submit" name="action" value="reject">
+            Reject
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h2>Upload Issued Certificate</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <label>Upload Certificate PDF:</label>
+        <br><br>
+
+        <input type="file" name="certificate_file" accept=".pdf">
+
+        <br><br>
+
+        <button type="submit" name="action" value="upload_certificate">
+            Upload Certificate
+        </button>
+
+    </form>
+
+</body>
+</html>

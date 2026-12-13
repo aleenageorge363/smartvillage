@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Feedback</title>
+</head>
+
+<body>
+
+    <h1>Submit Feedback</h1>
+
+    <a href="{% url 'citizen_dashboard' %}">Back to Dashboard</a>
+
+    <hr>
+
+    <h2>Worker Service Feedback</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Worker Name:</label><br>
+        <select name="worker" required>
+            <option value="">Select Worker</option>
+            <option value="WRK001">Arun Kumar</option>
+            <option value="WRK002">Rahul Das</option>
+            <option value="WRK003">Manoj Kumar</option>
+        </select>
+
+        <br><br>
+
+        <label>Service Provided:</label><br>
+        <select name="service" required>
+            <option value="">Select Service</option>
+            <option value="Electrical Work">Electrical Work</option>
+            <option value="Plumbing">Plumbing</option>
+            <option value="Carpentry">Carpentry</option>
+            <option value="Painting">Painting</option>
+        </select>
+
+        <br><br>
+
+        <label>Rating:</label><br>
+
+        <input type="radio" name="rating" value="1" required>
+        1 Star
+
+        <input type="radio" name="rating" value="2">
+        2 Stars
+
+        <input type="radio" name="rating" value="3">
+        3 Stars
+
+        <input type="radio" name="rating" value="4">
+        4 Stars
+
+        <input type="radio" name="rating" value="5">
+        5 Stars
+
+        <br><br>
+
+        <label>Comments:</label><br>
+        <textarea name="comments" rows="5"
+                  placeholder="Write your feedback here..."
+                  required></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+
+</body>
+</html>

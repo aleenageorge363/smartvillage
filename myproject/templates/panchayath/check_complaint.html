@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaint Details</title>
+</head>
+
+<body>
+
+    <h1>Complaint Details</h1>
+
+    <a href="{% url 'view_complaint' %}">Back to Complaints</a>
+
+    <hr>
+
+    <h2>Complainant Information</h2>
+
+    <p>Complainant Name: Rahul Kumar</p>
+    <p>Complaint ID: CID001</p>
+    <p>Category: Road Maintenance</p>
+    <p>Address: North Paravur, Ernakulam</p>
+    <p>Description: Roads are damaged and accidents are happening. Please take action as soon as possible.</p>
+    <p>Complaint Date: 08-12-2026</p>
+    <p>Status: Pending</p>
+
+    <hr>
+
+    <h2>Complaint Decision</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <button type="submit" name="action" value="resolved">
+            Mark as Resolved
+        </button>
+
+        <button type="submit" name="action" value="rejected">
+           Dissolved
+        </button>
+
+    </form>
+
+</body>
+</html>

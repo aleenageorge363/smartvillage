@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+</head>
+<body>
+
+    <h1>My Profile</h1>
+    <p>View and manage personal and service details.</p>
+
+    <h2>Personal Details</h2>
+
+    <p>Full Name: Rahul Kumar</p>
+    <p>Phone Number:> 9876543210</p>
+    <p>Email Address:> rahul@gmail.com</p>
+    <p>Place: North Paravur</p>
+
+
+    <h2>Service Details</h2>
+
+    <p>Service Type: Plumber</p>
+    <p>Additional Services: Pipe Repair, Tap Repair</p>
+    <p>Experience: 3 Years</p>
+
+    <a href="{% url 'edit_profile' %}">
+    <button type="button">Edit Profile</button>
+    </a>
+
+</body>
+</html>

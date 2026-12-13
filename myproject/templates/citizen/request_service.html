@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Request a Service</title>
+</head>
+<body>
+
+    <header>
+        <h2>Smart Village</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="/logout/">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Request a Local Service</h1>
+        <p>Enter your details and select the service you need.</p>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <h2>Your Details</h2>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <br><br>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" required></textarea>
+            <br><br>
+
+            <h2>Service Details</h2>
+
+            <label for="service">Select Required Service:</label>
+
+            <select id="service" name="service" required>
+                <option value="">Select Service</option>
+                <option value="Plumber">Plumber</option>
+                <option value="Electrician">Electrician</option>
+                <option value="Carpenter">Carpenter</option>
+                <option value="Painter">Painter</option>
+                <option value="House Cleaning">House Cleaning</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <br><br>
+
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" required></textarea>
+            <br><br>
+
+            <button type="submit">Find Workers</button>
+
+        </form>
+
+        <p>
+            <a href="/citizen/dashboard/">Back to Dashboard</a>
+        </p>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Worker Feedback</title>
+</head>
+
+<body>
+
+    <h1>Worker Feedback</h1>
+
+    <a href="{% url 'citizen_dashboard' %}">Back to Dashboard</a>
+
+    <hr>
+
+    <form method="GET">
+
+        <label>Select Worker:</label>
+
+        <select name="worker" required>
+            <option value="">Select Worker</option>
+            <option value="WRK001">Arun Kumar</option>
+            <option value="WRK002">Rahul Das</option>
+            <option value="WRK003">Manoj Kumar</option>
+        </select>
+
+        <button type="submit">View Feedback</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Worker Details</h2>
+
+    <p>Worker ID: WRK001</p>
+    <p>Worker Name: Arun Kumar</p>
+    <p>Average Rating: 4.5 / 5</p>
+    <p>Total Reviews: 2</p>
+
+    <hr>
+
+    <h2>Feedback Details</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <th>Sl. No.</th>
+            <th>Citizen Name</th>
+            <th>Service Provided</th>
+            <th>Rating</th>
+            <th>Comments</th>
+            <th>Feedback Date</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Rahul Kumar</td>
+            <td>Electrical Work</td>
+            <td>5 / 5</td>
+            <td>Excellent service. Work was completed on time.</td>
+            <td>10-12-2026</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Anjali Thomas</td>
+            <td>Electrical Work</td>
+            <td>4 / 5</td>
+            <td>Good service and professional behaviour.</td>
+            <td>08-12-2026</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

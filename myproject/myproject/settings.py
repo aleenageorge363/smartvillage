@@ -41,7 +41,7 @@ INSTALLED_APPS = [
     'certificate',
     'complaint',
     'public_info',
-    'appointments',
+    'healthcare',
     'medical_records',
     'workers',
     'feedback',

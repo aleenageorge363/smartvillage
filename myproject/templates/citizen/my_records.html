@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Medical Records</title>
+</head>
+<body>
+
+    <h1>My Medical Records</h1>
+
+    <a href="{% url 'citizen_dashboard' %}">Back to Dashboard</a>
+
+    <hr>
+
+    <h2>Medical History</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <th>Sl. No.</th>
+            <th>Record ID</th>
+            <th>Visit Date</th>
+            <th>Doctor Name</th>
+            <th>Diagnosis</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>MR001</td>
+            <td>10-12-2026</td>
+            <td>Dr. Arun</td>
+            <td>Fever</td>
+            <td>
+                <a href="{% url 'view_records' %}">View Details</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>MR002</td>
+            <td>05-11-2026</td>
+            <td>Dr. Anjali</td>
+            <td>Common Cold</td>
+            <td>
+                <a href="{% url 'view_records' %}">View Details</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>MR003</td>
+            <td>20-10-2026</td>
+            <td>Dr. Arun</td>
+            <td>Headache</td>
+            <td>
+                <a href="{% url 'view_records' %}">View Details</a>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

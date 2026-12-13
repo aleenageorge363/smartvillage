@@ -20,4 +20,11 @@ from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('accounts.urls')),
+    path('', include('certificate.urls')),
+    path('', include('complaint.urls')),
+    path('', include('public_info.urls')),
+    path('', include('healthcare.urls')),
+    path('', include('workers.urls')),
+    path('', include('medical_records.urls')),
+    path('', include('feedback.urls')),
 ]

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Doctors</title>
+</head>
+
+<body>
+
+    <h1>Manage Doctors</h1>
+
+    <a href="{% url 'hospital_dashboard' %}">Back to Dashboard</a>
+
+    <hr>
+
+    <h2>Doctor Profiles</h2>
+
+    <div>
+
+        <h3>Dr. Arun</h3>
+
+        <p>Doctor ID: DOC001</p>
+        <p>Qualification: MBBS</p>
+        <p>Experience: 8 Years</p>
+        <p>Phone Number: 9876543210</p>
+        <p>Consultation Time: 09:00 AM - 12:00 PM</p>
+        <p>Status: Available</p>
+
+        <a href="#">Available</a>
+        <a href="#">Not Available</a>
+
+        <br><br>
+
+        <a href="{% url 'editdoctor' %}">Edit Profile</a>
+
+        <a href="#">Delete</a>
+
+    </div>
+
+    <hr>
+
+    <div>
+
+        <h3>Dr. Anjali</h3>
+
+        <p>Doctor ID: DOC002</p>
+        <p>Qualification: MBBS</p>
+        <p>Experience: 6 Years</p>
+        <p>Phone Number: 9876543211</p>
+        <p>Consultation Time: 09:00 AM - 12:00 PM</p>
+        <p>Status: Available</p>
+
+        <a href="#">Available</a>
+        <a href="#">Not Available</a>
+
+        <br><br>
+
+        <a href="{% url 'editdoctor' %}">Edit Profile</a>
+
+        <a href="#">Delete</a>
+
+    </div>
+
+    <hr>
+
+    <h2>Add Doctor Profile</h2>
+
+    <a href="#">Add Doctor</a>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Doctor Appointment</title>
+</head>
+<body>
+
+    <h1>Book Doctor Appointment</h1>
+
+    <a href="{% url 'view_healthcare' %}">Back to Healthcare Information</a>
+
+
+    <h2>Available Doctors</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <th>Doctor Name</th>
+            <th>Qualification</th>
+            <th>Experience</th>
+            <th>Consultation Time</th>
+        </tr>
+
+        <tr>
+            <td>Dr. Arun</td>
+            <td>MBBS</td>
+            <td>8 Years</td>
+            <td>09:00 AM - 12:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Dr. Anjali</td>
+            <td>MBBS</td>
+            <td>6 Years</td>
+            <td>09:00 AM - 12:00 PM</td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <hr>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <h2>Patient Details</h2>
+
+        <label>Patient Name:</label><br>
+        <input type="text" name="patient_name" required>
+        <br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" required>
+        <br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" min="1" required>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="3" cols="35" required></textarea>
+        <br><br>
+
+        <h2>Appointment Details</h2>
+
+        <label>Appointment Date:</label><br>
+        <input type="date" name="appointment_date" required>
+        <br><br>
+
+        <label>Select Doctor:</label><br>
+        <select name="doctor" required>
+            <option value="">Select Doctor</option>
+            <option value="DOC001">Dr. Arun</option>
+            <option value="DOC002">Dr. Anjali</option>
+        </select>
+        <br><br>
+
+        <label>Consultation Time:</label><br>
+        <select name="consultation_time" required>
+            <option value="">Select Time</option>
+            <option value="09:00">09:00 AM</option>
+            <option value="10:00">10:00 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="12:00">12:00 PM</option>
+        </select>
+        <br><br>
+
+        <label>Available Slot Number:</label><br>
+        <select name="slot_number" required>
+            <option value="">Select Slot</option>
+            <option value="1">01</option>
+            <option value="2">02</option>
+            <option value="3">03</option>
+            <option value="4">04</option>
+            <option value="5">05</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+
+</body>
+</html>

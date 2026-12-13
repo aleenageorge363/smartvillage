@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Village - Citizen Dashboard</title>
+</head>
+<body>
+
+    <header>
+        <h1>Smart Village</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="/logout/">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <aside>
+            <h2>Citizen</h2>
+
+            <nav>
+                <a href="#">Dashboard</a><br><br>
+                <a href="{% url 'select_certificate' %}">Certificates</a><br><br>
+                <a href="{% url 'complaint' %}">Complaints</a><br><br>
+                <a href="{% url 'booking' %}">Heathcare</a><br><br>
+                <a href="{% url 'request_service' %}">Worker Services</a><br><br>
+                <a href="{% url 'my_records' %}">Medical Records</a><br><br>
+                <a href="{% url 'view_publicinfo' %}">Public Information</a><br><br>
+                <a href="{% url 'submit_feedback' %}">Feedback</a><br><br>
+                <a href="#">My Profile</a>
+            </nav>
+        </aside>
+
+        <section>
+
+            <h2>Citizen Dashboard</h2>
+            <p>Welcome to Smart Village</p>
+
+            <section>
+
+                <div>
+                    <h3>Certificate Requests</h3>
+                    <h2>5</h2>
+                    <p>Total Applications</p>
+                    <p>Pending: 2</p>
+                    <p>Completed: 3</p>
+                </div>
+
+                <div>
+                    <h3>Complaints</h3>
+                    <h2>4</h2>
+                    <p>Total Complaints</p>
+                    <p>Pending: 1</p>
+                    <p>Resolved: 3</p>
+                </div>
+
+                <div>
+                    <h3>Doctor Appointments</h3>
+                    <h2>3</h2>
+                    <p>Total Appointments</p>
+                    <p>Pending: 1</p>
+                    <p>Approved: 2</p>
+                </div>
+
+                <div>
+                    <h3>Worker Requests</h3>
+                    <h2>2</h2>
+                    <p>Total Requests</p>
+                    <p>Pending: 1</p>
+                    <p>Approved: 1</p>
+                </div>
+
+            </section>
+
+            <section>
+
+                <h2>Recent Activity</h2>
+
+                <table border="1">
+
+                    <tr>
+                        <th>Service</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+
+                    <tr>
+                        <td>Income Certificate</td>
+                        <td>05-12-2026</td>
+                        <td>Pending</td>
+                    </tr>
+
+                    <tr>
+                        <td>Water Leakage Complaint</td>
+                        <td>04-12-2026</td>
+                        <td>Resolved</td>
+                    </tr>
+
+                    <tr>
+                        <td>Doctor Appointment</td>
+                        <td>03-12-2026</td>
+                        <td>Approved</td>
+                    </tr>
+
+                    <tr>
+                        <td>Plumbing Service</td>
+                        <td>02-12-2026</td>
+                        <td>Pending</td>
+                    </tr>
+
+                </table>
+
+            </section>
+
+            <section>
+
+                <h2>Latest Public Information</h2>
+
+                <div>
+                    <h3>Water Supply Update</h3>
+                    <p>Information about the latest water supply schedule.</p>
+                </div>
+
+                <div>
+                    <h3>Government Scheme</h3>
+                    <p>Details about a newly announced government scheme.</p>
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Medical Records</title>
+</head>
+<body>
+
+    <h1>Manage Medical Records</h1>
+
+    <a href="{% url 'hospital_dashboard' %}">Back to Dashboard</a>
+
+    <hr>
+
+    <h2>Search Patient</h2>
+
+    <form method="GET">
+        <label>Patient Name / Patient ID:</label>
+        <input type="text" name="search" placeholder="Enter patient name or ID">
+
+        <button type="submit">Search</button>
+    </form>
+
+    <br>
+
+    <h2>Patient Details</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <th>Sl. No.</th>
+            <th>Patient ID</th>
+            <th>Patient Name</th>
+            <th>Phone Number</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>CIT001</td>
+            <td>Rahul Kumar</td>
+            <td>9876543210</td>
+            <td>
+                <a href="#">View Records</a>
+                |
+                <a href="{% url 'add_record' %}">Add Record</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>CIT002</td>
+            <td>Meera Raj</td>
+            <td>9876543211</td>
+            <td>
+                <a href="#">View Records</a>
+                |
+                <a href="{% url 'add_record' %}">Add Record</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>CIT003</td>
+            <td>Arun Das</td>
+            <td>9876543212</td>
+            <td>
+                <a href="#">View Records</a>
+                |
+                <a href="{% url 'add_record' %}">Add Record</a>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

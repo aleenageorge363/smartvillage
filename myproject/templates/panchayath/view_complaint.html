@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Complaints</title>
+</head>
+<body>
+
+    <h2>Smart Village</h2>
+    <nav>
+        <a href="/">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="/logout/">Logout</a>
+    </nav>
+    
+
+    <h1>Register Complaints</h1>
+    <p>View all Complaints.</p>
+
+    <hr>
+
+    <h2>All Complaints</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <th>Serial No.</th>
+            <th>Applicant Name</th>
+            <th>Category</th>
+            <th>Complaint ID</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Anil</td>
+            <td>Road</td>
+            <td>CIT001</td>
+            <td><a href='/view/'>View</a></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Sneha</td>
+            <td>Road</td>
+            <td>CIT004</td>
+            <td><a href='/view/'>View</a></td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Rahul</td>
+            <td>street light</td>
+            <td>CIT005</td>
+            <td><a href='/view/'>View</a></td>
+        </tr>
+
+    </table>
+
+    <p><a href="{% url 'panchayath_dashboard' %}">Back to Dashboard</a></p>
+
+</body>
+</html>

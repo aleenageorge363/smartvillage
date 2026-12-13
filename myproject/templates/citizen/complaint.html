@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Complaint</title>
+</head>
+<body>
+
+    <header>
+        <h1>SMART VILLAGE</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="/logout/">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Register a Complaint</h2>
+        <p>Submit your complaint about any village-related issue.</p>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            {% csrf_token %}
+
+            <label>Applicant Name:</label><br>
+            <input type="text" name="title" required>
+            <br><br>
+
+            <label>Complaint Category:</label><br>
+            <select name="category" required>
+                <option value="">Select Category</option>
+                <option value="Water Supply">Water Supply</option>
+                <option value="Road">Road</option>
+                <option value="Street Light">Street Light</option>
+                <option value="Waste Management">Waste Management</option>
+                <option value="Drainage">Drainage</option>
+                <option value="Other">Other</option>
+            </select>
+            <br><br>
+
+            <label>Description:</label><br>
+            <textarea name="description" required></textarea>
+            <br><br>
+
+            <label>Location / Address:</label><br>
+            <textarea name="address" required></textarea>
+            <br><br>
+
+            <label>Upload Photo (Optional):</label><br>
+            <input type="file" name="photo" accept="image/*">
+            <br><br>
+
+            <button type="submit">Submit Complaint</button>
+
+            <button type="reset">Clear</button>
+
+        </form>
+
+        <p>
+            <a href="/citizen/dashboard/">Back to Dashboard</a>
+        </p>
+
+    </main>
+
+</body>
+</html>
